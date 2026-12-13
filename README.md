@@ -98,6 +98,6 @@ is the source of truth for a given file.
 
 ## Status
 
-Pre-registration frozen 2026-08-22 (`docs/`). Resampling experiments next.
-Single model, single item family; treated as a limitation, not a general
-claim.
+Complete. Pre-registration frozen 2026-08-22 (`docs/`); resampling runs and
+analysis finished; findings in the write-up. Single model, single item family;
+treated as a limitation, not a general claim.
